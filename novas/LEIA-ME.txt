@@ -1,0 +1,36 @@
+PACOTE DE ANÚNCIOS BAIUGU: 58 PEÇAS ÚNICAS DE ROUPA INFANTIL
+Gerado em 05/12/2026. Plataformas: Shopee e Mercado Livre.
+
+ESTRUTURA DA PASTA
+- ANUNCIOS_BAIUGU.xlsx: uma linha por peça, com código, tipo, tamanho, título do Mercado Livre (até 60 caracteres),
+  título da Shopee (até 120), descrição, palavras-chave, preço e a coluna "Conferir".
+- Uma subpasta por código (BF-C01 ... BM-C22). Cada uma tem:
+    01_capa.jpg            peça sozinha no fundo branco (use como foto principal)
+    02_crianca.jpg         criança vestindo a peça, no parque
+    03_close_estampa.jpg   close real da estampa (foto original)
+    04_detalhes.jpg        infográfico de detalhes
+    05_medidas.jpg         medidas desta peça
+    06_natal.jpg           criança em cena de Natal
+    ANUNCIO.txt            títulos, descrição, palavras-chave, ficha técnica, ordem das fotos e pendências
+  Todas as fotos estão em 1200x1200. Subir na ordem dos números.
+
+CÓDIGOS
+- BF-C = conjunto de menina | BF-V = vestido de menina | BM-C = conjunto de menino.
+- Cada código é 1 peça única de 1 tamanho: estoque 1 e sem variações de tamanho ou cor.
+
+REGRAS
+- Descrição igual nas duas plataformas. No Mercado Livre, não colocar links, telefone nem contato.
+- Pronta entrega, com envio em até 24h após a confirmação do pagamento.
+- Marca: a da etiqueta, ou "Sem marca". Não usar "Baiugu", porque é revenda.
+- Material: vestidos e conjuntos de menina são de algodão. As bermudas de tactel são BM-C06, BM-C14 e BM-C19.
+  Os outros conjuntos de menino estão com material "Conferir etiqueta".
+- Preço vindo da planilha antiga (baiugu_anuncios_58_pecas.xlsx): R$ 39,90. Confirmar antes de publicar.
+
+PENDÊNCIAS
+1. BF-C01 e BF-C02, conjuntos de menina tamanho 1: falta a medida. Não têm 05_medidas.jpg e a descrição
+   está com "[AGUARDANDO MEDIDAS]".
+2. Material dos 19 conjuntos de menino sem tactel: conferir na etiqueta.
+3. Medidas a reconferir: vestido tamanhos 6 e 8, camiseta de menino tamanho 8, shorts de menina tamanhos 6 e 8.
+   Alguns números parecem trocados.
+4. As fotos da criança e de Natal foram geradas por IA a partir da peça real. A capa ("peça passada") também
+   foi tratada por IA. Antes de publicar, conferir se a estampa bate com a peça física.
